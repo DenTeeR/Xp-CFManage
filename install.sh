@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
 # CF Control installer & manager — Developed by DenTeeR
-# Usage:  curl -fsSL https://raw.githubusercontent.com/DenTeeR/CFManagement/main/install.sh | sudo bash
+# Usage:  curl -fsSL https://raw.githubusercontent.com/DenTeeR/Xp-CFManage/main/install.sh | sudo bash
 set -Eeuo pipefail
 
 APP="CF Control"; DEV="DenTeeR"; VER="3.0"
-REPO="${CFBOT_REPO:-DenTeeR/CFManagement}"; BRANCH="${CFBOT_BRANCH:-main}"
+REPO="${CFBOT_REPO:-DenTeeR/Xp-CFManage}"; BRANCH="${CFBOT_BRANCH:-main}"
 RAW="https://raw.githubusercontent.com/${REPO}/${BRANCH}"
 DIR="/opt/cfbot"; ENVF="/etc/cfbot.env"; SVC="cfbot"; SVCUSER="cfbot"
 UNIT="/etc/systemd/system/${SVC}.service"; BIN="/usr/local/bin/cfbot"; LOG="/var/log/cfbot-install.log"

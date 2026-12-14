@@ -69,7 +69,7 @@ Developed by **DenTeeR**
 ## 🚀 Install (Ubuntu / Debian)
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/DenTeeR/CFManagement/main/install.sh | sudo bash
+curl -fsSL https://raw.githubusercontent.com/DenTeeR/Xp-CFManage/main/install.sh | sudo bash
 ```
 
 The installer asks for your **bot token** ([@BotFather](https://t.me/BotFather)) and **admin ID** ([@userinfobot](https://t.me/userinfobot)), then sets up everything (Python venv with pinned dependencies, encryption key, systemd service, `cfbot` manager).
@@ -77,7 +77,7 @@ The installer asks for your **bot token** ([@BotFather](https://t.me/BotFather))
 Non-interactive:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/DenTeeR/CFManagement/main/install.sh \
+curl -fsSL https://raw.githubusercontent.com/DenTeeR/Xp-CFManage/main/install.sh \
   | sudo BOT_TOKEN="123:ABC" ADMIN_IDS="111,222" bash
 ```
 
@@ -189,7 +189,7 @@ The tests drive the whole bot against in-memory fakes of Telegram and the Cloudf
 ## 📁 Structure
 
 ```
-CFManagement/
+Xp-CFManage/
 ├── install.sh         # installer + manager (DenTeeR UI)
 ├── cfbot.py           # the bot (single file)
 ├── requirements.txt   # pinned dependencies
